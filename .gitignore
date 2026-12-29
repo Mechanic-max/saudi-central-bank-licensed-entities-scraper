@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Environment
+.env
+
+# Data files
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.rar
+*.zip
+*.log
